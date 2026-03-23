@@ -1,0 +1,54 @@
+# --- Build Directories ---
+out/
+build/
+bin/
+vcpkg_installed/
+
+# --- Visual Studio ---
+.vs/
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.db
+*.opendb
+*.ipch
+*.aps
+*.ncb
+*.tmp
+
+# --- Compiled Binaries & Objects ---
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.obj
+*.o
+*.a
+*.so
+
+# --- Qt Generated Files (if not in build folder) ---
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# --- Data & Local Config ---
+# Ignore local runtime data but keep the directory
+data/*.json
+!data/.gitkeep
+
+# --- System Files ---
+Thumbs.db
+.DS_Store
+
+# --- CMake leftovers ---
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
